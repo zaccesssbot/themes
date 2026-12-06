@@ -3,8 +3,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 3
@@ -19,8 +18,7 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 3
@@ -39,8 +37,7 @@ updates:
   - package-ecosystem: npm
     directory: /scripts/screenshot
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 3
@@ -58,8 +55,7 @@ updates:
   - package-ecosystem: gradle
     directory: /editors/jetbrains
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 3
