@@ -197,7 +197,7 @@ for (const mirror of mirrors) {
   const changed = !run("git", ["diff", "--cached", "--quiet"], { cwd: dir, allowFail: true }).ok;
   if (changed) {
     console.log(run("git", ["diff", "--cached", "--stat"], { cwd: dir }).out);
-    act(`commit and push the ${version} files to ${repo}`, "git", ["commit", "--quiet", "-S", "-m", `chore: update to Zacess Themes ${version}`], { cwd: dir });
+    act(`commit and push the ${version} files to ${repo}`, "git", ["commit", "--quiet", "-S", "-m", `chore: publish v${version} (${new Date().toISOString().slice(0, 10)})`], { cwd: dir });
     act(`push ${repo}`, "git", ["push", "--quiet", "origin", "HEAD"], { cwd: dir });
   } else {
     console.log(`${repo} already matches ${version}.`);
