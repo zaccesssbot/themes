@@ -53,7 +53,7 @@ its [changelog](https://github.com/zacesshq/themes/blob/main/CHANGELOG.md).
 > [!NOTE]
 > The theme is generated from one palette in [zacesshq/themes](https://github.com/zacesshq/themes),
 > which also has the same themes for VS Code, JetBrains IDEs, Neovim, Zed and terminals. The
-> read-only copy `zacesshq/obsidian-theme-warm`, which Obsidian's theme directory installs from, is updated by
+> read-only copy [zacesshq/obsidian-theme-warm](https://github.com/zacesshq/obsidian-theme-warm), which Obsidian's theme directory installs from, is updated by
 > each release. Issues, ideas and pull requests go to zacesshq/themes.
 
 ## Licence

@@ -7,10 +7,10 @@ needs no plugin.
 | Theme | Light mode | Dark mode | Folder | Read-only copy |
 | --- | --- | --- | --- | --- |
 | Zacess | Zacess Light | Zacess Dark | [zacess](zacess/README.md) | [zacesshq/obsidian-theme](https://github.com/zacesshq/obsidian-theme) |
-| Zacess Cream | Zacess Cream | Zacess Yellow on Black | [zacess-cream](zacess-cream/README.md) | `zacesshq/obsidian-theme-cream` |
-| Zacess High Contrast | Zacess High Contrast Light | Zacess High Contrast Dark | [zacess-high-contrast](zacess-high-contrast/README.md) | `zacesshq/obsidian-theme-high-contrast` |
-| Zacess Deep Contrast | Zacess Deep Contrast Light | Zacess Deep Contrast Dark | [zacess-deep-contrast](zacess-deep-contrast/README.md) | `zacesshq/obsidian-theme-deep-contrast` |
-| Zacess Warm | Zacess Warm Light | Zacess Warm Dark | [zacess-warm](zacess-warm/README.md) | `zacesshq/obsidian-theme-warm` |
+| Zacess Cream | Zacess Cream | Zacess Yellow on Black | [zacess-cream](zacess-cream/README.md) | [zacesshq/obsidian-theme-cream](https://github.com/zacesshq/obsidian-theme-cream) |
+| Zacess High Contrast | Zacess High Contrast Light | Zacess High Contrast Dark | [zacess-high-contrast](zacess-high-contrast/README.md) | [zacesshq/obsidian-theme-high-contrast](https://github.com/zacesshq/obsidian-theme-high-contrast) |
+| Zacess Deep Contrast | Zacess Deep Contrast Light | Zacess Deep Contrast Dark | [zacess-deep-contrast](zacess-deep-contrast/README.md) | [zacesshq/obsidian-theme-deep-contrast](https://github.com/zacesshq/obsidian-theme-deep-contrast) |
+| Zacess Warm | Zacess Warm Light | Zacess Warm Dark | [zacess-warm](zacess-warm/README.md) | [zacesshq/obsidian-theme-warm](https://github.com/zacesshq/obsidian-theme-warm) |
 
 Each folder holds the theme's `manifest.json`, `theme.css`, README and `screenshot.png`. The
 manifest and the stylesheet are written by `scripts/build.mjs` from the palette and the screenshot
