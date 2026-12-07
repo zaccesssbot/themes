@@ -43,25 +43,11 @@ btop system monitor and the Chrome and Firefox browsers.
 | Zacess Warm Dark | Light on dark | A gentler dark theme: cream and earthy colours on warm brown, 4.5:1 floor | `#e5d5b6` on `#211b17` |
 | Zacess Warm Light | Dark on light | A gentler light theme: dark brown and earthy colours on warm paper, 4.5:1 floor | `#342410` on `#f4ead5` |
 
-![Zacess Light: TypeScript, Python, Rust and HTML lines in dark colours on white, keywords in bold and comments in italics](previews/zacess-light.svg)
+![VS Code with the Zacess status bar button: selecting the theme name switches Zacess Dark to Zacess Light and the arrows step on to the other pairs](assets/demo/status-bar-button.gif)
 
-![Zacess Dark: the same code in light colours on near black](previews/zacess-dark.svg)
-
-![Zacess Yellow on Black: the same code in yellow, white and pale colours on black](previews/zacess-yellow-on-black.svg)
-
-![Zacess Cream: the same code in dark colours on cream](previews/zacess-cream.svg)
-
-![Zacess High Contrast Dark: the same code in white and bright colours on black, with a yellow accent](previews/zacess-high-contrast-dark.svg)
-
-![Zacess High Contrast Light: the same code in black and deep colours on white](previews/zacess-high-contrast-light.svg)
-
-![Zacess Deep Contrast Dark: the same code in white and saturated blue, magenta, gold, teal and orange on black](previews/zacess-deep-contrast-dark.svg)
-
-![Zacess Deep Contrast Light: the same code in black and vivid blue, magenta, brown, teal and red on white](previews/zacess-deep-contrast-light.svg)
-
-![Zacess Warm Dark: the same code in cream and soft amber, rust, olive, teal and rose on warm dark brown](previews/zacess-warm-dark.svg)
-
-![Zacess Warm Light: the same code in dark brown and deep rust, olive, teal and plum on warm paper](previews/zacess-warm-light.svg)
+In VS Code the status bar shows the theme in use. Select it to switch between light and dark. The
+arrows step to the next pair. [See all ten themes](previews/README.md) or try them on 20 languages in
+the [Studio](https://zacess.com/themes/).
 
 ## Colour is never the only signal
 
